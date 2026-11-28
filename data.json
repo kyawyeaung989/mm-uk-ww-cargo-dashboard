@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:22:27.076Z",
+  "updatedAt": "2026-11-28T13:23:13.498Z",
   "records": [
     {
       "id": "inv_ADF597_1795857939816",
@@ -859,7 +859,7 @@
       "boxes": 1,
       "kg": 5,
       "photos": [
-        "photos/inv_ADF567_1795872143577_1795872143577_1.jpg"
+        "photos/inv_ADF567_1795872190001_1795872190001_1.jpg"
       ],
       "kgPayStatus": "paid_mm",
       "kgCurrency": "GBP",
@@ -867,12 +867,12 @@
       "kgMmk": 0,
       "rate": 5500,
       "kgPayDate": "28.11.2026",
-      "deliStatus": "pay_uk",
+      "deliStatus": "paid_uk",
       "deliCurrency": "GBP",
       "deliGbp": 10,
       "deliMmk": 0,
       "deliRate": 5500,
-      "deliPayDate": "",
+      "deliPayDate": "28.11.2026",
       "insured": false,
       "insCurrency": "MMK",
       "insAmount": 0,
