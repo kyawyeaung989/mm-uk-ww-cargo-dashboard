@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T09:42:48.014Z",
+  "updatedAt": "2026-11-28T13:16:51.136Z",
   "records": [
     {
       "id": "inv_ADF597_1795857939816",
@@ -841,7 +841,7 @@
     {
       "id": "inv_ADF567_1795688457574",
       "invNo": "ADF567",
-      "date": "27.11.2026",
+      "date": "28.11.2026",
       "cargoType": "Risk",
       "kgBreakdowns": [
         {
@@ -859,19 +859,19 @@
       "boxes": 1,
       "kg": 5,
       "photos": [
-        "photos/inv_ADF567_1795774917949_1795774917949_1.jpg"
+        "photos/inv_ADF567_1795871807753_1795871807753_1.jpg"
       ],
       "kgPayStatus": "paid_mm",
       "kgCurrency": "GBP",
       "kgGbp": 70,
       "kgMmk": 0,
-      "rate": 0,
-      "kgPayDate": "27.11.2026",
-      "deliStatus": "pay_uk",
+      "rate": 5500,
+      "kgPayDate": "28.11.2026",
+      "deliStatus": "office_pickup",
       "deliCurrency": "GBP",
-      "deliGbp": 0,
+      "deliGbp": 10,
       "deliMmk": 0,
-      "deliRate": 0,
+      "deliRate": 5500,
       "deliPayDate": "",
       "insured": false,
       "insCurrency": "MMK",
@@ -881,8 +881,12 @@
       "discAmount": 0,
       "ready": false,
       "dispatched": false,
-      "archived": true,
-      "note": ""
+      "archived": false,
+      "note": "",
+      "insRate": 5500,
+      "discRate": 5500,
+      "invoiceStage": "Revised",
+      "sourceApp": "mm-invoice-v44"
     },
     {
       "id": "inv_ADF596_1795686309298",
