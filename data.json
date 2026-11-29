@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:28:30.769Z",
+  "updatedAt": "2026-11-29T05:31:54.322Z",
   "records": [
     {
       "id": "inv_ADF597_1795857939816",
@@ -22,20 +22,19 @@
       "boxes": 1,
       "kg": 5.5,
       "photos": [
-        "photos/inv_ADF597_1795857939816_1795857939817_1.jpg",
-        "photos/inv_ADF597_1795857939816_1795857943210_2.jpg"
+        "photos/inv_ADF597_1795930310684_1795930310684_1.jpg"
       ],
       "kgPayStatus": "unpaid",
       "kgCurrency": "GBP",
       "kgGbp": 71.5,
       "kgMmk": 0,
-      "rate": 0,
+      "rate": 5500,
       "kgPayDate": "28.11.2026",
-      "deliStatus": "pay_uk",
+      "deliStatus": "paid_uk",
       "deliCurrency": "GBP",
       "deliGbp": 15,
       "deliMmk": 0,
-      "deliRate": 0,
+      "deliRate": 5500,
       "deliPayDate": "28.11.2026",
       "insured": false,
       "insCurrency": "MMK",
@@ -46,7 +45,11 @@
       "ready": false,
       "dispatched": false,
       "archived": false,
-      "note": "paid"
+      "note": "paid",
+      "insRate": 5500,
+      "discRate": 5500,
+      "invoiceStage": "Revised",
+      "sourceApp": "mm-invoice-v44"
     },
     {
       "id": "rec_1795845406775_fh5x",
