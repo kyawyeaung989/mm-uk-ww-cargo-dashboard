@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:23:13.498Z",
+  "updatedAt": "2026-11-29T03:25:20.607Z",
   "records": [
     {
       "id": "inv_ADF597_1795857939816",
@@ -881,12 +881,8 @@
       "discAmount": 0,
       "ready": false,
       "dispatched": false,
-      "archived": false,
-      "note": "",
-      "insRate": 5500,
-      "discRate": 5500,
-      "invoiceStage": "Revised",
-      "sourceApp": "mm-invoice-v44"
+      "archived": true,
+      "note": ""
     },
     {
       "id": "inv_ADF596_1795686309298",
