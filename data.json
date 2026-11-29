@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:34:34.892Z",
+  "updatedAt": "2026-11-29T05:37:06.256Z",
   "records": [
     {
       "id": "inv_ADF597_1795857939816",
@@ -22,9 +22,9 @@
       "boxes": 1,
       "kg": 5.5,
       "photos": [
-        "photos/inv_ADF597_1795930470699_1795930470699_1.jpg"
+        "photos/inv_ADF597_1795930621801_1795930621801_1.jpg"
       ],
-      "kgPayStatus": "unpaid",
+      "kgPayStatus": "paid_uk",
       "kgCurrency": "GBP",
       "kgGbp": 71.5,
       "kgMmk": 0,
