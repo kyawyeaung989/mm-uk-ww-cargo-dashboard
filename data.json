@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:25:20.607Z",
+  "updatedAt": "2026-11-29T05:26:25.026Z",
   "records": [
     {
       "id": "inv_ADF597_1795857939816",
@@ -46,7 +46,7 @@
       "ready": false,
       "dispatched": false,
       "archived": false,
-      "note": "Unpaid"
+      "note": "paid"
     },
     {
       "id": "rec_1795845406775_fh5x",
