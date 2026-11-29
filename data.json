@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:26:25.026Z",
+  "updatedAt": "2026-11-29T05:28:06.748Z",
   "records": [
     {
       "id": "inv_ADF597_1795857939816",
@@ -30,13 +30,13 @@
       "kgGbp": 71.5,
       "kgMmk": 0,
       "rate": 0,
-      "kgPayDate": "",
+      "kgPayDate": "28.11.2026",
       "deliStatus": "pay_uk",
       "deliCurrency": "GBP",
       "deliGbp": 15,
       "deliMmk": 0,
       "deliRate": 0,
-      "deliPayDate": "",
+      "deliPayDate": "28.11.2026",
       "insured": false,
       "insCurrency": "MMK",
       "insAmount": 0,
