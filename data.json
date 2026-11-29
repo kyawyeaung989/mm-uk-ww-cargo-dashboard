@@ -1,6 +1,59 @@
 {
-  "updatedAt": "2026-11-29T05:37:06.256Z",
+  "updatedAt": "2026-11-29T08:44:46.078Z",
   "records": [
+    {
+      "id": "inv_ADF598_1795941873463",
+      "invNo": "ADF598",
+      "date": "29.11.2026",
+      "cargoType": "Risk",
+      "kgBreakdowns": [
+        {
+          "category": "Risk",
+          "kg": 6.5
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Ma Su Myat San",
+      "senderPhone": "0943055703",
+      "receiver": "Ma Thi Thi San",
+      "receiverPhone": "07563155937",
+      "boxes": 1,
+      "kg": 6.5,
+      "photos": [
+        "photos/inv_ADF598_1795941873463_1795941873463_1.jpg",
+        "photos/inv_ADF598_1795941873463_1795941876495_2.jpg",
+        "photos/inv_ADF598_1795941873463_1795941879418_3.jpg",
+        "photos/inv_ADF598_1795941873463_1795941882145_4.jpg"
+      ],
+      "kgPayStatus": "paid_mm",
+      "kgCurrency": "MMK",
+      "kgGbp": 0,
+      "kgMmk": 618800,
+      "rate": 6800,
+      "kgPayDate": "29.11.2026",
+      "deliStatus": "paid_mm",
+      "deliCurrency": "MMK",
+      "deliGbp": 0,
+      "deliMmk": 102000,
+      "deliRate": 6800,
+      "deliPayDate": "29.11.2026",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 6800,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 6800,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF597_1795857939816",
       "invNo": "ADF597",
