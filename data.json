@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:48:16.438Z",
+  "updatedAt": "2026-11-29T08:57:01.998Z",
   "records": [
     {
       "id": "inv_ADF598_1795941873463",
@@ -884,52 +884,6 @@
       "dispatched": false,
       "archived": false,
       "note": "Only Cargo Fees Paid By MMK & Pick Up in UK Office"
-    },
-    {
-      "id": "inv_ADF567_1795688457574",
-      "invNo": "ADF567",
-      "date": "28.11.2026",
-      "cargoType": "Risk",
-      "kgBreakdowns": [
-        {
-          "category": "Risk",
-          "kg": 5
-        }
-      ],
-      "origin": "Myanmar",
-      "destType": "UK",
-      "destination": "UK",
-      "sender": "May Zon Moe",
-      "senderPhone": "09777994663",
-      "receiver": "Ahmed Jarmal",
-      "receiverPhone": "07894253729",
-      "boxes": 1,
-      "kg": 5,
-      "photos": [
-        "photos/inv_ADF567_1795872190001_1795872190001_1.jpg"
-      ],
-      "kgPayStatus": "paid_mm",
-      "kgCurrency": "GBP",
-      "kgGbp": 70,
-      "kgMmk": 0,
-      "rate": 5500,
-      "kgPayDate": "28.11.2026",
-      "deliStatus": "paid_uk",
-      "deliCurrency": "GBP",
-      "deliGbp": 10,
-      "deliMmk": 0,
-      "deliRate": 5500,
-      "deliPayDate": "28.11.2026",
-      "insured": false,
-      "insCurrency": "MMK",
-      "insAmount": 0,
-      "discount": false,
-      "discCurrency": "GBP",
-      "discAmount": 0,
-      "ready": false,
-      "dispatched": false,
-      "archived": true,
-      "note": ""
     },
     {
       "id": "inv_ADF596_1795686309298",
