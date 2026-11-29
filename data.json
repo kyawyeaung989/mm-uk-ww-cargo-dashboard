@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:44:46.078Z",
+  "updatedAt": "2026-11-29T08:48:16.438Z",
   "records": [
     {
       "id": "inv_ADF598_1795941873463",
@@ -23,7 +23,6 @@
       "kg": 6.5,
       "photos": [
         "photos/inv_ADF598_1795941873463_1795941873463_1.jpg",
-        "photos/inv_ADF598_1795941873463_1795941876495_2.jpg",
         "photos/inv_ADF598_1795941873463_1795941879418_3.jpg",
         "photos/inv_ADF598_1795941873463_1795941882145_4.jpg"
       ],
@@ -42,17 +41,13 @@
       "insured": false,
       "insCurrency": "MMK",
       "insAmount": 0,
-      "insRate": 6800,
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "discRate": 6800,
-      "note": "",
-      "invoiceStage": "Final Invoice",
-      "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": ""
     },
     {
       "id": "inv_ADF597_1795857939816",
@@ -98,11 +93,7 @@
       "ready": false,
       "dispatched": false,
       "archived": false,
-      "note": "paid",
-      "insRate": 5500,
-      "discRate": 5500,
-      "invoiceStage": "Revised",
-      "sourceApp": "mm-invoice-v44"
+      "note": "paid"
     },
     {
       "id": "rec_1795845406775_fh5x",
