@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-11-30T04:48:38.275Z",
+  "updatedAt": "2026-11-30T05:44:50.588Z",
   "records": [
+    {
+      "id": "inv_ADF600_1796017474749",
+      "invNo": "ADF600",
+      "date": "30.11.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 6
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Ma Myat Lay Win",
+      "senderPhone": "095007077",
+      "receiver": "Ko Nanda Soe",
+      "receiverPhone": "+447772057923",
+      "boxes": 1,
+      "kg": 6,
+      "photos": [
+        "photos/inv_ADF600_1796017474749_1796017474749_1.jpg",
+        "photos/inv_ADF600_1796017474749_1796017482590_2.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 78,
+      "kgMmk": 0,
+      "rate": 5500,
+      "kgPayDate": "30.11.2026",
+      "deliStatus": "pay_uk",
+      "deliCurrency": "GBP",
+      "deliGbp": 15,
+      "deliMmk": 0,
+      "deliRate": 5500,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 5500,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 5500,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "rec_1796014110926_lbmk",
       "invNo": "ADF599",
