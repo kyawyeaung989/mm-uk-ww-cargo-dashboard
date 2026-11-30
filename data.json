@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-11-29T08:57:01.998Z",
+  "updatedAt": "2026-11-30T04:48:38.275Z",
   "records": [
+    {
+      "id": "rec_1796014110926_lbmk",
+      "invNo": "ADF599",
+      "date": "30.11.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 3.5
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "U Zel Daung",
+      "senderPhone": "09777779987",
+      "receiver": "Daung Nan",
+      "receiverPhone": "07774417668",
+      "boxes": 1,
+      "kg": 3.5,
+      "photos": [
+        "photos/rec_1796014110926_lbmk_1796014110926_1.jpg",
+        "photos/rec_1796014110926_lbmk_1796014114350_2.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 45.5,
+      "kgMmk": 0,
+      "rate": 0,
+      "kgPayDate": "",
+      "deliStatus": "pay_uk",
+      "deliCurrency": "GBP",
+      "deliGbp": 10,
+      "deliMmk": 0,
+      "deliRate": 0,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "GBP",
+      "insAmount": 0,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "note": "Un Paid",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF598_1795941873463",
       "invNo": "ADF598",
