@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:09:33.340Z",
+  "updatedAt": "2026-11-30T10:13:34.859Z",
   "records": [
     {
       "id": "inv_ADF600_1796017474749",
@@ -955,7 +955,8 @@
       "boxes": 1,
       "kg": 5,
       "photos": [
-        "photos/rec_1795836458200_1axp_1795836458200_1.jpg"
+        "photos/rec_1795836458200_1axp_1795836458200_1.jpg",
+        "photos/rec_1795836458200_1axp_1796033610579_2.jpg"
       ],
       "kgPayStatus": "paid_mm",
       "kgCurrency": "MMK",
