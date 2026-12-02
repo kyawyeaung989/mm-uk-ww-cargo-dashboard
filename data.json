@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-01T02:54:20.255Z",
+  "updatedAt": "2026-12-02T07:52:15.230Z",
   "records": [
+    {
+      "id": "inv_ADF603_1796197923848",
+      "invNo": "ADF603",
+      "date": "02.12.2026",
+      "cargoType": "Risk",
+      "kgBreakdowns": [
+        {
+          "category": "Risk",
+          "kg": 12.5
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Daw Khin Myo Thet",
+      "senderPhone": "09795969280",
+      "receiver": "Khin Tee Tee",
+      "receiverPhone": "07384333305",
+      "boxes": 1,
+      "kg": 12.5,
+      "photos": [
+        "photos/inv_ADF603_1796197923848_1796197923848_1.jpg",
+        "photos/inv_ADF603_1796197923848_1796197929889_2.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 162.5,
+      "kgMmk": 0,
+      "rate": 5500,
+      "kgPayDate": "02.12.2026",
+      "deliStatus": "pay_uk",
+      "deliCurrency": "GBP",
+      "deliGbp": 20,
+      "deliMmk": 0,
+      "deliRate": 5500,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 5500,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 5500,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF600_1796017474749",
       "invNo": "ADF600",
