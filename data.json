@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-02T08:12:40.298Z",
+  "updatedAt": "2026-12-02T09:44:59.383Z",
   "records": [
+    {
+      "id": "rec_1796204679180_1kt3",
+      "invNo": "ADF601",
+      "date": "02.12.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 37.4
+        },
+        {
+          "category": "Risk",
+          "kg": 8
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Daw Khin Myo Than",
+      "senderPhone": "095105238",
+      "receiver": "Kyaw Thu Ya",
+      "receiverPhone": "+447402121442",
+      "boxes": 1,
+      "kg": 45.4,
+      "photos": [
+        "photos/rec_1796204679180_1kt3_1796204679180_1.jpg",
+        "photos/rec_1796204679180_1kt3_1796204683185_2.jpg",
+        "photos/rec_1796204679180_1kt3_1796204687015_3.jpg",
+        "photos/rec_1796204679180_1kt3_1796204690764_4.jpg",
+        "photos/rec_1796204679180_1kt3_1796204695409_5.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 0,
+      "kgMmk": 0,
+      "rate": 0,
+      "kgPayDate": "",
+      "deliStatus": "pay_uk",
+      "deliCurrency": "GBP",
+      "deliGbp": 0,
+      "deliMmk": 0,
+      "deliRate": 0,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "GBP",
+      "insAmount": 0,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "note": "Unpaid",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF602_1796199148829",
       "invNo": "ADF602",
@@ -40,17 +94,13 @@
       "insured": false,
       "insCurrency": "MMK",
       "insAmount": 0,
-      "insRate": 5500,
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "discRate": 5500,
-      "note": "",
-      "invoiceStage": "Final Invoice",
-      "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": ""
     },
     {
       "id": "inv_ADF603_1796197923848",
@@ -91,17 +141,13 @@
       "insured": false,
       "insCurrency": "MMK",
       "insAmount": 0,
-      "insRate": 5500,
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "discRate": 5500,
-      "note": "",
-      "invoiceStage": "Final Invoice",
-      "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": ""
     },
     {
       "id": "inv_ADF600_1796017474749",
