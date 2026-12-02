@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-02T07:52:15.230Z",
+  "updatedAt": "2026-12-02T08:12:40.298Z",
   "records": [
+    {
+      "id": "inv_ADF602_1796199148829",
+      "invNo": "ADF602",
+      "date": "02.12.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 2
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Tin Thandar Swe Win",
+      "senderPhone": "09402591643",
+      "receiver": "Yu Yu Swe Win",
+      "receiverPhone": "+447985255176",
+      "boxes": 1,
+      "kg": 2,
+      "photos": [
+        "photos/inv_ADF602_1796199148829_1796199148829_1.jpg",
+        "photos/inv_ADF602_1796199148829_1796199154906_2.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 24,
+      "kgMmk": 0,
+      "rate": 5500,
+      "kgPayDate": "02.12.2026",
+      "deliStatus": "pay_uk",
+      "deliCurrency": "GBP",
+      "deliGbp": 10,
+      "deliMmk": 0,
+      "deliRate": 5500,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 5500,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 5500,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF603_1796197923848",
       "invNo": "ADF603",
