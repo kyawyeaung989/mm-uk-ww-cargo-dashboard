@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:46:44.344Z",
+  "updatedAt": "2026-12-03T09:46:51.768Z",
   "records": [
     {
       "id": "rec_1796204679180_1kt3",
@@ -334,7 +334,7 @@
       "discCurrency": "GBP",
       "discAmount": 0,
       "ready": false,
-      "dispatched": false,
+      "dispatched": true,
       "archived": false,
       "note": "paid"
     },
@@ -1125,7 +1125,7 @@
       "discCurrency": "GBP",
       "discAmount": 0,
       "ready": false,
-      "dispatched": false,
+      "dispatched": true,
       "archived": false,
       "note": "Only Cargo Fees Paid By MMK & Pick Up in UK Office"
     },
