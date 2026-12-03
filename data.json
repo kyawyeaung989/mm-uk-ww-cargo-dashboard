@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:46:32.612Z",
+  "updatedAt": "2026-12-03T09:46:35.743Z",
   "records": [
     {
       "id": "rec_1796204679180_1kt3",
@@ -98,7 +98,7 @@
       "discCurrency": "GBP",
       "discAmount": 0,
       "ready": false,
-      "dispatched": false,
+      "dispatched": true,
       "archived": false,
       "note": ""
     },
@@ -145,7 +145,7 @@
       "discCurrency": "GBP",
       "discAmount": 0,
       "ready": false,
-      "dispatched": false,
+      "dispatched": true,
       "archived": false,
       "note": ""
     },
