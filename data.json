@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:00:26.663Z",
+  "updatedAt": "2026-12-03T09:46:22.647Z",
   "records": [
     {
       "id": "rec_1796204679180_1kt3",
@@ -32,13 +32,13 @@
         "photos/rec_1796204679180_1kt3_1796204690764_4.jpg",
         "photos/rec_1796204679180_1kt3_1796204695409_5.jpg"
       ],
-      "kgPayStatus": "unpaid",
+      "kgPayStatus": "paid_uk",
       "kgCurrency": "GBP",
-      "kgGbp": 0,
+      "kgGbp": 535.25,
       "kgMmk": 0,
       "rate": 0,
       "kgPayDate": "",
-      "deliStatus": "pay_uk",
+      "deliStatus": "none",
       "deliCurrency": "GBP",
       "deliGbp": 0,
       "deliMmk": 0,
