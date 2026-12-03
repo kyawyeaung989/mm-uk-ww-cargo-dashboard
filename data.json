@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:47:26.034Z",
+  "updatedAt": "2026-12-03T09:47:30.522Z",
   "records": [
     {
       "id": "rec_1796204679180_1kt3",
@@ -335,7 +335,7 @@
       "discAmount": 0,
       "ready": false,
       "dispatched": true,
-      "archived": false,
+      "archived": true,
       "note": "paid"
     },
     {
