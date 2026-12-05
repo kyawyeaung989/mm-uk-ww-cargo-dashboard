@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-05T04:04:13.382Z",
+  "updatedAt": "2026-12-05T04:07:21.358Z",
   "records": [
     {
       "id": "inv_ADF604_1796443170426",
       "invNo": "ADF604",
-      "date": "4.12.2026",
+      "date": "04.12.2026",
       "cargoType": "Standard",
       "kgBreakdowns": [
         {
@@ -15,29 +15,29 @@
       "origin": "Myanmar",
       "destType": "UK",
       "destination": "UK",
-      "sender": "Ma Myo Pa Pa",
+      "sender": "Myo Pa Pa",
       "senderPhone": "095040096",
       "receiver": "Rabiyar",
-      "receiverPhone": "07984599566 /  +447904843760",
+      "receiverPhone": "0798459566  /  +447904843760",
       "boxes": 1,
       "kg": 46,
       "photos": [
-        "photos/inv_ADF604_1796443170426_1796443170427_1.jpg",
-        "photos/inv_ADF604_1796443170426_1796443176118_2.jpg",
-        "photos/inv_ADF604_1796443170426_1796443179972_3.jpg",
-        "photos/inv_ADF604_1796443170426_1796443183822_4.jpg"
+        "photos/inv_ADF604_1796443622605_1796443622606_1.jpg",
+        "photos/inv_ADF604_1796443622605_1796443628287_2.jpg",
+        "photos/inv_ADF604_1796443622605_1796443631633_3.jpg",
+        "photos/inv_ADF604_1796443622605_1796443636476_4.jpg"
       ],
       "kgPayStatus": "unpaid",
       "kgCurrency": "GBP",
       "kgGbp": 552,
       "kgMmk": 0,
-      "rate": 0,
-      "kgPayDate": "4.12.2026",
-      "deliStatus": "pay_uk",
+      "rate": 5500,
+      "kgPayDate": "05.12.2026",
+      "deliStatus": "none",
       "deliCurrency": "GBP",
       "deliGbp": 0,
       "deliMmk": 0,
-      "deliRate": 0,
+      "deliRate": 5500,
       "deliPayDate": "",
       "insured": false,
       "insCurrency": "MMK",
@@ -48,7 +48,11 @@
       "ready": false,
       "dispatched": false,
       "archived": false,
-      "note": ""
+      "note": "",
+      "insRate": 5500,
+      "discRate": 5500,
+      "invoiceStage": "Revised",
+      "sourceApp": "mm-invoice-v44"
     },
     {
       "id": "rec_1796204679180_1kt3",
