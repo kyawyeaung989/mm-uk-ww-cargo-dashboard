@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:59:48.674Z",
+  "updatedAt": "2026-12-05T04:00:33.161Z",
   "records": [
     {
       "id": "inv_ADF604_1796443170426",
@@ -42,17 +42,13 @@
       "insured": false,
       "insCurrency": "MMK",
       "insAmount": 0,
-      "insRate": 5500,
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "discRate": 5500,
-      "note": "",
-      "invoiceStage": "Final Invoice",
-      "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": ""
     },
     {
       "id": "rec_1796204679180_1kt3",
@@ -1179,7 +1175,7 @@
       "discAmount": 0,
       "ready": false,
       "dispatched": true,
-      "archived": false,
+      "archived": true,
       "note": "Only Cargo Fees Paid By MMK & Pick Up in UK Office"
     },
     {
