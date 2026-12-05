@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-05T04:07:21.358Z",
+  "updatedAt": "2026-12-05T04:29:06.655Z",
   "records": [
+    {
+      "id": "inv_ADF605_1796444940789",
+      "invNo": "ADF605",
+      "date": "04.12.2026",
+      "cargoType": "Gold & Jewelry",
+      "kgBreakdowns": [
+        {
+          "category": "Gold & Jewelry",
+          "kg": 4
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "KO Aung Saw Min",
+      "senderPhone": "09975029993",
+      "receiver": "Dr. Kay Thi Kyaw",
+      "receiverPhone": "07462278764",
+      "boxes": 1,
+      "kg": 4,
+      "photos": [
+        "photos/inv_ADF605_1796444940789_1796444940789_1.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 400,
+      "kgMmk": 0,
+      "rate": 5500,
+      "kgPayDate": "05.12.2026",
+      "deliStatus": "none",
+      "deliCurrency": "GBP",
+      "deliGbp": 0,
+      "deliMmk": 0,
+      "deliRate": 5500,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 5500,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 5500,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF604_1796443170426",
       "invNo": "ADF604",
