@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:04:13.488Z",
+  "updatedAt": "2026-12-06T03:07:32.470Z",
   "records": [
     {
       "id": "inv_ADF605_1796444940789",
@@ -50,7 +50,7 @@
     {
       "id": "inv_ADF604_1796443170426",
       "invNo": "ADF604",
-      "date": "05.12.2026",
+      "date": "04.12.2026",
       "cargoType": "Standard",
       "kgBreakdowns": [
         {
@@ -68,22 +68,22 @@
       "boxes": 1,
       "kg": 46,
       "photos": [
-        "photos/inv_ADF604_1796526237682_1796526237682_1.jpg",
-        "photos/inv_ADF604_1796526237682_1796526241364_2.jpg",
-        "photos/inv_ADF604_1796526237682_1796526244751_3.jpg",
-        "photos/inv_ADF604_1796526237682_1796526248960_4.jpg"
+        "photos/inv_ADF604_1796443622605_1796443622606_1.jpg",
+        "photos/inv_ADF604_1796443622605_1796443628287_2.jpg",
+        "photos/inv_ADF604_1796443622605_1796443631633_3.jpg",
+        "photos/inv_ADF604_1796443622605_1796443636476_4.jpg"
       ],
-      "kgPayStatus": "paid_mm",
+      "kgPayStatus": "unpaid",
       "kgCurrency": "GBP",
       "kgGbp": 552,
       "kgMmk": 0,
-      "rate": 5500,
+      "rate": 0,
       "kgPayDate": "05.12.2026",
-      "deliStatus": "office_pickup",
+      "deliStatus": "pay_uk",
       "deliCurrency": "GBP",
       "deliGbp": 0,
       "deliMmk": 0,
-      "deliRate": 5500,
+      "deliRate": 0,
       "deliPayDate": "",
       "insured": false,
       "insCurrency": "MMK",
@@ -94,11 +94,7 @@
       "ready": false,
       "dispatched": false,
       "archived": false,
-      "note": "",
-      "insRate": 5500,
-      "discRate": 5500,
-      "invoiceStage": "Revised",
-      "sourceApp": "mm-invoice-v44"
+      "note": ""
     },
     {
       "id": "rec_1796204679180_1kt3",
@@ -319,13 +315,13 @@
         "photos/rec_1796014110926_lbmk_1796014110926_1.jpg",
         "photos/rec_1796014110926_lbmk_1796014114350_2.jpg"
       ],
-      "kgPayStatus": "unpaid",
+      "kgPayStatus": "paid_uk",
       "kgCurrency": "GBP",
       "kgGbp": 45.5,
       "kgMmk": 0,
       "rate": 0,
       "kgPayDate": "",
-      "deliStatus": "pay_uk",
+      "deliStatus": "paid_uk",
       "deliCurrency": "GBP",
       "deliGbp": 10,
       "deliMmk": 0,
