@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:33:01.602Z",
+  "updatedAt": "2026-12-06T09:38:59.892Z",
   "records": [
     {
       "id": "inv_ADF605_1796444940789",
@@ -73,7 +73,7 @@
         "photos/inv_ADF604_1796443622605_1796443631633_3.jpg",
         "photos/inv_ADF604_1796443622605_1796443636476_4.jpg"
       ],
-      "kgPayStatus": "unpaid",
+      "kgPayStatus": "paid_uk",
       "kgCurrency": "GBP",
       "kgGbp": 552,
       "kgMmk": 0,
