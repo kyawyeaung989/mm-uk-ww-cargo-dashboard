@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:24:17.314Z",
+  "updatedAt": "2026-12-06T07:18:06.247Z",
   "records": [
     {
       "id": "inv_ADF605_1796444940789",
@@ -1108,17 +1108,17 @@
       "photos": [
         "photos/rec_1795838811540_6vt2_1795838811540_1.jpg"
       ],
-      "kgPayStatus": "unpaid",
-      "kgCurrency": "GBP",
-      "kgGbp": 140,
-      "kgMmk": 0,
-      "rate": 0,
+      "kgPayStatus": "paid_mm",
+      "kgCurrency": "MMK",
+      "kgGbp": 0,
+      "kgMmk": 931000,
+      "rate": 6650,
       "kgPayDate": "",
-      "deliStatus": "pay_uk",
-      "deliCurrency": "GBP",
-      "deliGbp": 15,
-      "deliMmk": 0,
-      "deliRate": 0,
+      "deliStatus": "paid_mm",
+      "deliCurrency": "MMK",
+      "deliGbp": 0,
+      "deliMmk": 99750,
+      "deliRate": 6650,
       "deliPayDate": "",
       "insured": false,
       "insCurrency": "GBP",
@@ -1129,7 +1129,7 @@
       "ready": false,
       "dispatched": true,
       "archived": true,
-      "note": "Unpaid"
+      "note": "paid"
     },
     {
       "id": "rec_1795838364355_a7dn",
