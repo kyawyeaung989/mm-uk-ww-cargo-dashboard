@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:18:06.247Z",
+  "updatedAt": "2026-12-06T08:33:01.602Z",
   "records": [
     {
       "id": "inv_ADF605_1796444940789",
@@ -133,7 +133,7 @@
       "kgMmk": 0,
       "rate": 0,
       "kgPayDate": "",
-      "deliStatus": "none",
+      "deliStatus": "pay_uk",
       "deliCurrency": "GBP",
       "deliGbp": 0,
       "deliMmk": 0,
@@ -148,7 +148,7 @@
       "ready": false,
       "dispatched": true,
       "archived": true,
-      "note": "Unpaid"
+      "note": "paid"
     },
     {
       "id": "inv_ADF602_1796199148829",
