@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:07:32.470Z",
+  "updatedAt": "2026-12-06T03:08:15.789Z",
   "records": [
     {
       "id": "inv_ADF605_1796444940789",
@@ -336,7 +336,7 @@
       "ready": false,
       "dispatched": true,
       "archived": true,
-      "note": "Un Paid"
+      "note": "Paid"
     },
     {
       "id": "inv_ADF598_1795941873463",
