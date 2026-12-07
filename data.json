@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:41:17.560Z",
+  "updatedAt": "2026-12-07T03:53:19.235Z",
   "records": [
     {
       "id": "inv_ADF606_1796614870842",
@@ -28,28 +28,24 @@
       "kgCurrency": "GBP",
       "kgGbp": 20,
       "kgMmk": 0,
-      "rate": 5500,
+      "rate": 0,
       "kgPayDate": "07.12.2026",
-      "deliStatus": "none",
+      "deliStatus": "pay_uk",
       "deliCurrency": "GBP",
       "deliGbp": 0,
       "deliMmk": 0,
-      "deliRate": 5500,
+      "deliRate": 0,
       "deliPayDate": "",
       "insured": false,
       "insCurrency": "MMK",
       "insAmount": 0,
-      "insRate": 5500,
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "discRate": 5500,
-      "note": "",
-      "invoiceStage": "Final Invoice",
-      "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": ""
     },
     {
       "id": "inv_ADF605_1796444940789",
@@ -144,11 +140,7 @@
       "ready": false,
       "dispatched": true,
       "archived": false,
-      "note": "",
-      "insRate": 5500,
-      "discRate": 5500,
-      "invoiceStage": "Revised",
-      "sourceApp": "mm-invoice-v44"
+      "note": ""
     },
     {
       "id": "rec_1796204679180_1kt3",
