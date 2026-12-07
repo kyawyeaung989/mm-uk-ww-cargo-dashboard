@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:53:19.235Z",
+  "updatedAt": "2026-12-07T03:54:30.944Z",
   "records": [
     {
       "id": "inv_ADF606_1796614870842",
@@ -178,8 +178,8 @@
       "kgGbp": 535.25,
       "kgMmk": 0,
       "rate": 0,
-      "kgPayDate": "",
-      "deliStatus": "pay_uk",
+      "kgPayDate": "6.12.2026",
+      "deliStatus": "none",
       "deliCurrency": "GBP",
       "deliGbp": 0,
       "deliMmk": 0,
