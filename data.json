@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T05:49:11.781Z",
+  "updatedAt": "2026-12-08T05:50:17.003Z",
   "records": [
     {
       "id": "inv_ADF6067_1796708790550",
       "invNo": "ADF6067",
       "date": "08.12.2026",
-      "cargoType": "Risk",
+      "cargoType": "Standard",
       "kgBreakdowns": [
         {
-          "category": "Risk",
+          "category": "Standard",
           "kg": 12
         }
       ],
