@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-08T05:54:13.643Z",
+  "updatedAt": "2026-12-08T06:49:21.385Z",
   "records": [
+    {
+      "id": "inv_ADF608_1796712549760",
+      "invNo": "ADF608",
+      "date": "08.12.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 8.5
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Daw Cho Cho Oo",
+      "senderPhone": "095321579",
+      "receiver": "May Myat Noe Khaing",
+      "receiverPhone": "+447774415966",
+      "boxes": 1,
+      "kg": 8.5,
+      "photos": [
+        "photos/inv_ADF608_1796712549760_1796712549760_1.jpg",
+        "photos/inv_ADF608_1796712549760_1796712556092_2.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 102,
+      "kgMmk": 0,
+      "rate": 5500,
+      "kgPayDate": "08.12.2026",
+      "deliStatus": "pay_uk",
+      "deliCurrency": "GBP",
+      "deliGbp": 15,
+      "deliMmk": 0,
+      "deliRate": 5500,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 5500,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 5500,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF6067_1796708790550",
       "invNo": "ADF6067",
