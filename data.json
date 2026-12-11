@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-11T04:15:08.553Z",
+  "updatedAt": "2026-12-11T04:25:33.075Z",
   "records": [
+    {
+      "id": "inv_ADF610_1796963125499",
+      "invNo": "ADF610",
+      "date": "11.12.2026",
+      "cargoType": "Risk",
+      "kgBreakdowns": [
+        {
+          "category": "Risk",
+          "kg": 13
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Daw Cho Aye Mar",
+      "senderPhone": "09252090919",
+      "receiver": "Ko Si Thu",
+      "receiverPhone": "07774410849",
+      "boxes": 1,
+      "kg": 13,
+      "photos": [
+        "photos/inv_ADF610_1796963125499_1796963125499_1.jpg",
+        "photos/inv_ADF610_1796963125499_1796963128813_2.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 169,
+      "kgMmk": 0,
+      "rate": 5500,
+      "kgPayDate": "11.12.2026",
+      "deliStatus": "pay_uk",
+      "deliCurrency": "GBP",
+      "deliGbp": 20,
+      "deliMmk": 0,
+      "deliRate": 5500,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 5500,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 5500,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF609_1796712864968",
       "invNo": "ADF609",
