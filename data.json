@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:10:19.401Z",
+  "updatedAt": "2026-12-11T04:12:19.446Z",
   "records": [
     {
       "id": "inv_ADF609_1796712864968",
@@ -45,7 +45,7 @@
       "discAmount": 0,
       "ready": false,
       "dispatched": true,
-      "archived": false,
+      "archived": true,
       "note": ""
     },
     {
@@ -92,7 +92,7 @@
       "discAmount": 0,
       "ready": false,
       "dispatched": true,
-      "archived": false,
+      "archived": true,
       "note": ""
     },
     {
