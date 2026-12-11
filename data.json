@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:13:46.545Z",
+  "updatedAt": "2026-12-11T04:14:50.091Z",
   "records": [
     {
       "id": "inv_ADF609_1796712864968",
@@ -165,13 +165,13 @@
       "photos": [
         "photos/inv_ADF606_1796614870842_1796614870842_1.jpg"
       ],
-      "kgPayStatus": "unpaid",
+      "kgPayStatus": "paid_uk",
       "kgCurrency": "GBP",
       "kgGbp": 20,
       "kgMmk": 0,
       "rate": 0,
       "kgPayDate": "07.12.2026",
-      "deliStatus": "pay_uk",
+      "deliStatus": "none",
       "deliCurrency": "GBP",
       "deliGbp": 0,
       "deliMmk": 0,
