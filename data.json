@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:57:44.667Z",
+  "updatedAt": "2026-12-11T04:10:15.901Z",
   "records": [
     {
       "id": "inv_ADF609_1796712864968",
@@ -44,7 +44,7 @@
       "discCurrency": "GBP",
       "discAmount": 0,
       "ready": false,
-      "dispatched": false,
+      "dispatched": true,
       "archived": false,
       "note": ""
     },
