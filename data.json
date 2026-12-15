@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-14T10:04:48.377Z",
+  "updatedAt": "2026-12-15T02:43:57.203Z",
   "records": [
+    {
+      "id": "inv_ADF612_1797302612191",
+      "invNo": "ADF612",
+      "date": "14.12.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 42
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "Worldwide",
+      "destination": "Thailand",
+      "sender": "U Than Tun",
+      "senderPhone": "09420133522",
+      "receiver": "Anty Kay Thi",
+      "receiverPhone": "+44771332110",
+      "boxes": 1,
+      "kg": 42,
+      "photos": [
+        "photos/inv_ADF612_1797302612191_1797302612191_1.jpg",
+        "photos/inv_ADF612_1797302612191_1797302617358_2.jpg",
+        "photos/inv_ADF612_1797302612191_1797302620742_3.jpg",
+        "photos/inv_ADF612_1797302612191_1797302624249_4.jpg",
+        "photos/inv_ADF612_1797302612191_1797302627423_5.jpg",
+        "photos/inv_ADF612_1797302612191_1797302630439_6.jpg",
+        "photos/inv_ADF612_1797302612191_1797302633118_7.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 126,
+      "kgMmk": 0,
+      "rate": 5500,
+      "kgPayDate": "15.12.2026",
+      "deliStatus": "none",
+      "deliCurrency": "GBP",
+      "deliGbp": 0,
+      "deliMmk": 0,
+      "deliRate": 5500,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 5500,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 5500,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF611_1797242665562",
       "invNo": "ADF611",
