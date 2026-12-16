@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-16T03:29:16.128Z",
+  "updatedAt": "2026-12-16T05:17:03.205Z",
   "records": [
+    {
+      "id": "rec_1797398205157_8owt",
+      "invNo": "ADF613",
+      "date": "15.12.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 6
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Phoo Thit Ko",
+      "senderPhone": "09964260920",
+      "receiver": "Ye Than Lwin",
+      "receiverPhone": "0757085443",
+      "boxes": 1,
+      "kg": 6,
+      "photos": [
+        "photos/rec_1797398205157_8owt_1797398205158_1.jpg",
+        "photos/rec_1797398205157_8owt_1797398215887_2.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 72,
+      "kgMmk": 0,
+      "rate": 0,
+      "kgPayDate": "",
+      "deliStatus": "pay_uk",
+      "deliCurrency": "GBP",
+      "deliGbp": 15,
+      "deliMmk": 0,
+      "deliRate": 0,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "GBP",
+      "insAmount": 0,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "note": "",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF612_1797302612191",
       "invNo": "ADF612",
