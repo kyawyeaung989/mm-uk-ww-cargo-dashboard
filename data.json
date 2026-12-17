@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-17T07:28:06.422Z",
+  "updatedAt": "2026-12-17T07:52:59.570Z",
   "records": [
+    {
+      "id": "inv_ADF616_1797493970970",
+      "invNo": "ADF616",
+      "date": "17.12.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 56
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "Worldwide",
+      "destination": "Netherland",
+      "sender": "Ma Sandar",
+      "senderPhone": "09966322019",
+      "receiver": "Nan Mya Soe San",
+      "receiverPhone": "+31628304610",
+      "boxes": 1,
+      "kg": 56,
+      "photos": [
+        "photos/inv_ADF616_1797493970970_1797493970970_1.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 716.8,
+      "kgMmk": 0,
+      "rate": 5500,
+      "kgPayDate": "17.12.2026",
+      "deliStatus": "none",
+      "deliCurrency": "GBP",
+      "deliGbp": 0,
+      "deliMmk": 0,
+      "deliRate": 5500,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 5500,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 5500,
+      "note": "",
+      "invoiceStage": "Revised",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF615_1797492481217",
       "invNo": "ADF615",
