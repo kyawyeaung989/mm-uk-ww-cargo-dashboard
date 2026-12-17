@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:17:03.205Z",
+  "updatedAt": "2026-12-17T02:51:44.720Z",
   "records": [
     {
       "id": "rec_1797398205157_8owt",
@@ -25,13 +25,13 @@
         "photos/rec_1797398205157_8owt_1797398205158_1.jpg",
         "photos/rec_1797398205157_8owt_1797398215887_2.jpg"
       ],
-      "kgPayStatus": "unpaid",
+      "kgPayStatus": "paid_uk",
       "kgCurrency": "GBP",
       "kgGbp": 72,
       "kgMmk": 0,
       "rate": 0,
       "kgPayDate": "",
-      "deliStatus": "pay_uk",
+      "deliStatus": "paid_uk",
       "deliCurrency": "GBP",
       "deliGbp": 15,
       "deliMmk": 0,
@@ -43,10 +43,10 @@
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "note": "",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": ""
     },
     {
       "id": "inv_ADF612_1797302612191",
