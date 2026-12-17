@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-17T02:51:44.720Z",
+  "updatedAt": "2026-12-17T03:09:35.400Z",
   "records": [
+    {
+      "id": "rec_1797476945035_0xvt",
+      "invNo": "ADF614",
+      "date": "16.12.2026",
+      "cargoType": "Risk",
+      "kgBreakdowns": [
+        {
+          "category": "Risk",
+          "kg": 9
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Ma Yamin Khaing",
+      "senderPhone": "09455101010",
+      "receiver": "Hein Bhone Htet",
+      "receiverPhone": "+447494135581",
+      "boxes": 1,
+      "kg": 9,
+      "photos": [
+        "photos/rec_1797476945035_0xvt_1797476945035_1.jpg",
+        "photos/rec_1797476945035_0xvt_1797476960371_2.jpg"
+      ],
+      "kgPayStatus": "paid_mm",
+      "kgCurrency": "MMK",
+      "kgGbp": 0,
+      "kgMmk": 813150,
+      "rate": 6950,
+      "kgPayDate": "16.12.2026",
+      "deliStatus": "paid_mm",
+      "deliCurrency": "MMK",
+      "deliGbp": 0,
+      "deliMmk": 104250,
+      "deliRate": 6950,
+      "deliPayDate": "16.12.2026",
+      "insured": false,
+      "insCurrency": "GBP",
+      "insAmount": 0,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "note": "",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "rec_1797398205157_8owt",
       "invNo": "ADF613",
