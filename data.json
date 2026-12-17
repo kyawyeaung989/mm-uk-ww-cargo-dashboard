@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-17T03:19:25.675Z",
+  "updatedAt": "2026-12-17T07:28:06.422Z",
   "records": [
+    {
+      "id": "inv_ADF615_1797492481217",
+      "invNo": "ADF615",
+      "date": "17.12.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 15
+        }
+      ],
+      "origin": "Thailand",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "U Than Tun",
+      "senderPhone": "0942013352",
+      "receiver": "Anty Kay Thi",
+      "receiverPhone": "+44771332110",
+      "boxes": 1,
+      "kg": 15,
+      "photos": [
+        "photos/inv_ADF615_1797492481217_1797492481217_1.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 180,
+      "kgMmk": 0,
+      "rate": 5500,
+      "kgPayDate": "17.12.2026",
+      "deliStatus": "none",
+      "deliCurrency": "GBP",
+      "deliGbp": 0,
+      "deliMmk": 0,
+      "deliRate": 5500,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 5500,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 5500,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "rec_1797476945035_0xvt",
       "invNo": "ADF614",
