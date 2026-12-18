@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:52:59.570Z",
+  "updatedAt": "2026-12-18T03:27:57.698Z",
   "records": [
     {
       "id": "inv_ADF616_1797493970970",
@@ -39,17 +39,13 @@
       "insured": false,
       "insCurrency": "MMK",
       "insAmount": 0,
-      "insRate": 5500,
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "discRate": 5500,
-      "note": "",
-      "invoiceStage": "Revised",
-      "sourceApp": "mm-invoice-v44",
       "ready": false,
-      "dispatched": false,
-      "archived": false
+      "dispatched": true,
+      "archived": true,
+      "note": ""
     },
     {
       "id": "inv_ADF615_1797492481217",
@@ -89,17 +85,13 @@
       "insured": false,
       "insCurrency": "MMK",
       "insAmount": 0,
-      "insRate": 5500,
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "discRate": 5500,
-      "note": "",
-      "invoiceStage": "Final Invoice",
-      "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": ""
     },
     {
       "id": "rec_1797476945035_0xvt",
@@ -143,10 +135,10 @@
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "note": "",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": ""
     },
     {
       "id": "rec_1797398205157_8owt",
