@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-18T03:33:02.971Z",
+  "updatedAt": "2026-12-18T07:54:04.311Z",
   "records": [
     {
       "id": "inv_ADF617_1797564770336",
       "invNo": "ADF617",
-      "date": "17.12.2026",
-      "cargoType": "Risk",
+      "date": "18.12.2026",
+      "cargoType": "Standard",
       "kgBreakdowns": [
         {
-          "category": "Risk",
-          "kg": 9
+          "category": "Standard",
+          "kg": 5.5
         }
       ],
       "origin": "Myanmar",
       "destType": "UK",
       "destination": "UK",
-      "sender": "Ma Thant",
-      "senderPhone": "0943063940",
-      "receiver": "Bhone Myat Pie",
-      "receiverPhone": "07882585991",
+      "sender": "Hlwan Moe Aung",
+      "senderPhone": "09757830172",
+      "receiver": "Cho Thae Phyu",
+      "receiverPhone": "07826472139",
       "boxes": 1,
-      "kg": 9,
+      "kg": 5.5,
       "photos": [
-        "photos/inv_ADF617_1797564770336_1797564770336_1.jpg",
-        "photos/inv_ADF617_1797564770336_1797564777968_2.jpg"
+        "photos/inv_ADF617_1797580434091_1797580434091_1.jpg",
+        "photos/inv_ADF617_1797580434091_1797580438206_2.jpg"
       ],
       "kgPayStatus": "unpaid",
       "kgCurrency": "GBP",
-      "kgGbp": 117,
+      "kgGbp": 66,
       "kgMmk": 0,
       "rate": 5500,
       "kgPayDate": "",
@@ -46,7 +46,7 @@
       "discAmount": 0,
       "discRate": 5500,
       "note": "",
-      "invoiceStage": "Final Invoice",
+      "invoiceStage": "Revised",
       "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
