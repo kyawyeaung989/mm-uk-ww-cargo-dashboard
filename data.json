@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-21T03:57:29.609Z",
+  "updatedAt": "2026-12-21T09:51:30.087Z",
   "records": [
+    {
+      "id": "inv_ADF618_1797846680779",
+      "invNo": "ADF618",
+      "date": "21.12.2026",
+      "cargoType": "Gold & Jewelry",
+      "kgBreakdowns": [
+        {
+          "category": "Gold & Jewelry",
+          "kg": 2
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Ko Aung Saw Min",
+      "senderPhone": "09875029993",
+      "receiver": "Dr. Kay Thi Kyaw",
+      "receiverPhone": "07462278764",
+      "boxes": 1,
+      "kg": 2,
+      "photos": [
+        "photos/inv_ADF618_1797846680779_1797846680779_1.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 200,
+      "kgMmk": 0,
+      "rate": 7050,
+      "kgPayDate": "21.12.2026",
+      "deliStatus": "none",
+      "deliCurrency": "GBP",
+      "deliGbp": 0,
+      "deliMmk": 0,
+      "deliRate": 7050,
+      "deliPayDate": "",
+      "insured": true,
+      "insCurrency": "GBP",
+      "insAmount": 345.2,
+      "insRate": 7050,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 7050,
+      "note": "Insurance Fee (Yangon Paid): £345.2",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "rec_1797825410910_ta8w",
       "invNo": "ADF617",
