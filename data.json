@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:51:30.087Z",
+  "updatedAt": "2026-12-21T09:52:17.651Z",
   "records": [
     {
       "id": "inv_ADF618_1797846680779",
@@ -22,7 +22,7 @@
       "boxes": 1,
       "kg": 2,
       "photos": [
-        "photos/inv_ADF618_1797846680779_1797846680779_1.jpg"
+        "photos/inv_ADF618_1797846729436_1797846729436_1.jpg"
       ],
       "kgPayStatus": "unpaid",
       "kgCurrency": "GBP",
@@ -44,8 +44,8 @@
       "discCurrency": "GBP",
       "discAmount": 0,
       "discRate": 7050,
-      "note": "Insurance Fee (Yangon Paid): £345.2",
-      "invoiceStage": "Final Invoice",
+      "note": "Ins: £345.2",
+      "invoiceStage": "Revised",
       "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
