@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:57:06.175Z",
+  "updatedAt": "2026-12-21T03:57:23.462Z",
   "records": [
     {
       "id": "rec_1797825410910_ta8w",
@@ -43,10 +43,10 @@
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "note": "",
       "ready": false,
-      "dispatched": false,
-      "archived": false
+      "dispatched": true,
+      "archived": false,
+      "note": ""
     },
     {
       "id": "inv_ADF617_1797564770336",
@@ -91,7 +91,7 @@
       "discCurrency": "GBP",
       "discAmount": 0,
       "ready": false,
-      "dispatched": false,
+      "dispatched": true,
       "archived": false,
       "note": ""
     },
