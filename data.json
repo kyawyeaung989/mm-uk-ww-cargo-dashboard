@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-18T07:54:04.311Z",
+  "updatedAt": "2026-12-21T03:57:06.175Z",
   "records": [
+    {
+      "id": "rec_1797825410910_ta8w",
+      "invNo": "ADF617",
+      "date": "17.12.2026",
+      "cargoType": "Risk",
+      "kgBreakdowns": [
+        {
+          "category": "Risk",
+          "kg": 9
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "Ma Thant",
+      "senderPhone": "0943063940",
+      "receiver": "Bhone Myat Pie",
+      "receiverPhone": "07882585991",
+      "boxes": 1,
+      "kg": 9,
+      "photos": [
+        "photos/rec_1797825410910_ta8w_1797825410910_1.jpg",
+        "photos/rec_1797825410910_ta8w_1797825420119_2.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 0,
+      "kgMmk": 0,
+      "rate": 0,
+      "kgPayDate": "",
+      "deliStatus": "pay_uk",
+      "deliCurrency": "GBP",
+      "deliGbp": 15,
+      "deliMmk": 0,
+      "deliRate": 0,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "GBP",
+      "insAmount": 0,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "note": "",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF617_1797564770336",
       "invNo": "ADF617",
@@ -40,17 +87,13 @@
       "insured": false,
       "insCurrency": "MMK",
       "insAmount": 0,
-      "insRate": 5500,
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "discRate": 5500,
-      "note": "",
-      "invoiceStage": "Revised",
-      "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": ""
     },
     {
       "id": "inv_ADF616_1797493970970",
