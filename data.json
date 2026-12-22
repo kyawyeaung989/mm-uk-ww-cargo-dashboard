@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:09:09.511Z",
+  "updatedAt": "2026-12-22T03:17:42.588Z",
   "records": [
     {
       "id": "inv_ADF619_1797908877481",
@@ -40,17 +40,13 @@
       "insured": false,
       "insCurrency": "GBP",
       "insAmount": 0,
-      "insRate": 5500,
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "discRate": 5500,
-      "note": "",
-      "invoiceStage": "Revised",
-      "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": ""
     },
     {
       "id": "inv_ADF618_1797846680779",
@@ -79,28 +75,24 @@
       "kgCurrency": "GBP",
       "kgGbp": 200,
       "kgMmk": 0,
-      "rate": 7050,
+      "rate": 0,
       "kgPayDate": "21.12.2026",
-      "deliStatus": "none",
+      "deliStatus": "pay_uk",
       "deliCurrency": "GBP",
       "deliGbp": 0,
       "deliMmk": 0,
-      "deliRate": 7050,
+      "deliRate": 0,
       "deliPayDate": "",
       "insured": true,
       "insCurrency": "GBP",
-      "insAmount": 345.2,
-      "insRate": 7050,
+      "insAmount": 358,
       "discount": false,
       "discCurrency": "GBP",
       "discAmount": 0,
-      "discRate": 7050,
-      "note": "Ins: £345.2",
-      "invoiceStage": "Revised",
-      "sourceApp": "mm-invoice-v44",
       "ready": false,
       "dispatched": false,
-      "archived": false
+      "archived": false,
+      "note": "Ins: £358"
     },
     {
       "id": "rec_1797825410910_ta8w",
