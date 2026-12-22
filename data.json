@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-21T09:52:17.651Z",
+  "updatedAt": "2026-12-22T03:08:07.422Z",
   "records": [
+    {
+      "id": "inv_ADF619_1797908877481",
+      "invNo": "ADF619",
+      "date": "21.12.2026",
+      "cargoType": "Gold & Jewelry",
+      "kgBreakdowns": [
+        {
+          "category": "Gold & Jewelry",
+          "kg": 12.5
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "U Than Tun",
+      "senderPhone": "09420133522",
+      "receiver": "Anty Kay Thi",
+      "receiverPhone": "+44771332110",
+      "boxes": 1,
+      "kg": 12.5,
+      "photos": [
+        "photos/inv_ADF619_1797908877481_1797908877481_1.jpg",
+        "photos/inv_ADF619_1797908877481_1797908881724_2.jpg"
+      ],
+      "kgPayStatus": "unpaid",
+      "kgCurrency": "GBP",
+      "kgGbp": 175,
+      "kgMmk": 0,
+      "rate": 5500,
+      "kgPayDate": "22.12.2026",
+      "deliStatus": "none",
+      "deliCurrency": "GBP",
+      "deliGbp": 0,
+      "deliMmk": 0,
+      "deliRate": 5500,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "GBP",
+      "insAmount": 0,
+      "insRate": 5500,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 5500,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF618_1797846680779",
       "invNo": "ADF618",
