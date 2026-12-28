@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:40:52.880Z",
+  "updatedAt": "2026-12-28T03:52:21.559Z",
   "records": [
     {
       "id": "inv_ADF619_1797908877481",
@@ -46,11 +46,7 @@
       "ready": false,
       "dispatched": true,
       "archived": false,
-      "note": "",
-      "insRate": 7200,
-      "discRate": 7200,
-      "invoiceStage": "Revised",
-      "sourceApp": "mm-invoice-v44"
+      "note": ""
     },
     {
       "id": "inv_ADF618_1797846680779",
@@ -75,7 +71,7 @@
       "photos": [
         "photos/inv_ADF618_1797846729436_1797846729436_1.jpg"
       ],
-      "kgPayStatus": "unpaid",
+      "kgPayStatus": "paid_uk",
       "kgCurrency": "GBP",
       "kgGbp": 200,
       "kgMmk": 0,
