@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:52:21.559Z",
+  "updatedAt": "2026-12-29T03:10:20.769Z",
   "records": [
     {
       "id": "inv_ADF619_1797908877481",
@@ -165,13 +165,13 @@
         "photos/inv_ADF617_1797580434091_1797580434091_1.jpg",
         "photos/inv_ADF617_1797580434091_1797580438206_2.jpg"
       ],
-      "kgPayStatus": "unpaid",
+      "kgPayStatus": "paid_uk",
       "kgCurrency": "GBP",
       "kgGbp": 66,
       "kgMmk": 0,
       "rate": 0,
       "kgPayDate": "",
-      "deliStatus": "pay_uk",
+      "deliStatus": "paid_uk",
       "deliCurrency": "GBP",
       "deliGbp": 15,
       "deliMmk": 0,
