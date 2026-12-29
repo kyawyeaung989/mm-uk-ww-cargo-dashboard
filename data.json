@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-29T03:10:41.108Z",
+  "updatedAt": "2026-12-29T03:16:26.421Z",
   "records": [
+    {
+      "id": "inv_ADF620_1798514169438",
+      "invNo": "ADF620",
+      "date": "28.12.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 14
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "Worldwide",
+      "destination": "Poland",
+      "sender": "Daw Thi Thi Soe",
+      "senderPhone": "095052433",
+      "receiver": "Eaint Kyar Zin Soe",
+      "receiverPhone": "+48507615967",
+      "boxes": 1,
+      "kg": 14,
+      "photos": [
+        "photos/inv_ADF620_1798514169438_1798514169438_1.jpg",
+        "photos/inv_ADF620_1798514169438_1798514177131_2.jpg"
+      ],
+      "kgPayStatus": "paid_mm",
+      "kgCurrency": "MMK",
+      "kgGbp": 0,
+      "kgMmk": 1401400,
+      "rate": 7150,
+      "kgPayDate": "29.12.2026",
+      "deliStatus": "none",
+      "deliCurrency": "GBP",
+      "deliGbp": 0,
+      "deliMmk": 0,
+      "deliRate": 7150,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 7150,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 7150,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF619_1797908877481",
       "invNo": "ADF619",
