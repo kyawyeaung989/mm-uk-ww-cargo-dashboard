@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-29T03:16:26.421Z",
+  "updatedAt": "2026-12-29T03:23:18.325Z",
   "records": [
+    {
+      "id": "inv_ADF621_1798514584205",
+      "invNo": "ADF621",
+      "date": "28.12.2026",
+      "cargoType": "Standard",
+      "kgBreakdowns": [
+        {
+          "category": "Standard",
+          "kg": 16.5
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "Worldwide",
+      "destination": "Canada",
+      "sender": "Daw Thi Thi Soe",
+      "senderPhone": "095052433",
+      "receiver": "Swam  Yee Htet",
+      "receiverPhone": "7786815965",
+      "boxes": 1,
+      "kg": 16.5,
+      "photos": [
+        "photos/inv_ADF621_1798514584205_1798514584205_1.jpg",
+        "photos/inv_ADF621_1798514584205_1798514591872_2.jpg"
+      ],
+      "kgPayStatus": "paid_mm",
+      "kgCurrency": "MMK",
+      "kgGbp": 0,
+      "kgMmk": 2005575,
+      "rate": 7150,
+      "kgPayDate": "29812.2026",
+      "deliStatus": "none",
+      "deliCurrency": "GBP",
+      "deliGbp": 0,
+      "deliMmk": 0,
+      "deliRate": 7150,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 7150,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 7150,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF620_1798514169438",
       "invNo": "ADF620",
