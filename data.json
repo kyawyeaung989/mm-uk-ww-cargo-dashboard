@@ -1,6 +1,63 @@
 {
-  "updatedAt": "2026-12-29T03:23:42.299Z",
+  "updatedAt": "2026-12-30T03:43:29.375Z",
   "records": [
+    {
+      "id": "inv_ADF622_1798602164929",
+      "invNo": "ADF622",
+      "date": "29.12.2026",
+      "cargoType": "Risk",
+      "kgBreakdowns": [
+        {
+          "category": "Risk",
+          "kg": 5
+        },
+        {
+          "category": "Standard",
+          "kg": 9.5
+        }
+      ],
+      "origin": "Myanmar",
+      "destType": "UK",
+      "destination": "UK",
+      "sender": "U Khin Mg Thein",
+      "senderPhone": "092034328",
+      "receiver": "Kaung Myat Lin",
+      "receiverPhone": "+447774412621",
+      "boxes": 1,
+      "kg": 14.5,
+      "photos": [
+        "photos/inv_ADF622_1798602164929_1798602164929_1.jpg",
+        "photos/inv_ADF622_1798602164929_1798602176349_2.jpg",
+        "photos/inv_ADF622_1798602164929_1798602195044_3.jpg",
+        "photos/inv_ADF622_1798602164929_1798602201407_4.jpg"
+      ],
+      "kgPayStatus": "paid_mm",
+      "kgCurrency": "GBP",
+      "kgGbp": 179,
+      "kgMmk": 0,
+      "rate": 7150,
+      "kgPayDate": "30.12.2026",
+      "deliStatus": "pay_uk",
+      "deliCurrency": "MMK",
+      "deliGbp": 0,
+      "deliMmk": 143000,
+      "deliRate": 7150,
+      "deliPayDate": "",
+      "insured": false,
+      "insCurrency": "MMK",
+      "insAmount": 0,
+      "insRate": 7150,
+      "discount": false,
+      "discCurrency": "GBP",
+      "discAmount": 0,
+      "discRate": 7150,
+      "note": "",
+      "invoiceStage": "Final Invoice",
+      "sourceApp": "mm-invoice-v44",
+      "ready": false,
+      "dispatched": false,
+      "archived": false
+    },
     {
       "id": "inv_ADF621_1798514584205",
       "invNo": "ADF621",
