@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T04:18:10.327Z",
+  "updatedAt": "2026-12-31T04:21:32.981Z",
   "records": [
     {
       "id": "inv_ADF624_1798690551569",
       "invNo": "ADF624",
-      "date": "31012.2026",
+      "date": "30.12.2026",
       "cargoType": "Risk",
       "kgBreakdowns": [
         {
@@ -19,17 +19,17 @@
       "origin": "Myanmar",
       "destType": "UK",
       "destination": "UK",
-      "sender": "May Zon Moe",
-      "senderPhone": "09777994663",
-      "receiver": "Ahmed Jarmal",
-      "receiverPhone": "07894253729",
+      "sender": "Ko Hla Oo Mg",
+      "senderPhone": "09975246975",
+      "receiver": "Sumaiya Seedu",
+      "receiverPhone": "+447599104536",
       "boxes": 1,
       "kg": 17,
       "photos": [
-        "photos/inv_ADF624_1798690551569_1798690551569_1.jpg",
-        "photos/inv_ADF624_1798690551569_1798690559426_2.jpg",
-        "photos/inv_ADF624_1798690551569_1798690566078_3.jpg",
-        "photos/inv_ADF624_1798690551569_1798690569719_4.jpg"
+        "photos/inv_ADF624_1798690872606_1798690872606_1.jpg",
+        "photos/inv_ADF624_1798690872606_1798690881028_2.jpg",
+        "photos/inv_ADF624_1798690872606_1798690885407_3.jpg",
+        "photos/inv_ADF624_1798690872606_1798690888686_4.jpg"
       ],
       "kgPayStatus": "unpaid",
       "kgCurrency": "GBP",
@@ -52,7 +52,11 @@
       "ready": false,
       "dispatched": false,
       "archived": false,
-      "note": ""
+      "note": "",
+      "insRate": 5500,
+      "discRate": 5500,
+      "invoiceStage": "Revised",
+      "sourceApp": "mm-invoice-v44"
     },
     {
       "id": "rec_1798687618620_xloz",
