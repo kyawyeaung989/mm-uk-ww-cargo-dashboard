@@ -1,47 +1,41 @@
 {
-  "updatedAt": "2026-12-31T03:12:03.388Z",
+  "updatedAt": "2026-12-31T03:19:09.780Z",
   "records": [
     {
       "id": "inv_ADF622_1798602164929",
       "invNo": "ADF622",
-      "date": "29.12.2026",
+      "date": "30.12.2026",
       "cargoType": "Risk",
       "kgBreakdowns": [
         {
           "category": "Risk",
-          "kg": 5
-        },
-        {
-          "category": "Standard",
-          "kg": 9.5
+          "kg": 3
         }
       ],
       "origin": "Myanmar",
       "destType": "UK",
       "destination": "UK",
-      "sender": "U Khin Mg Thein",
-      "senderPhone": "092034328",
-      "receiver": "Kaung Myat Lin",
-      "receiverPhone": "+447774412621",
+      "sender": "Daw Khin San Yee",
+      "senderPhone": "09772720826",
+      "receiver": "Wyne Lay",
+      "receiverPhone": "0783087245",
       "boxes": 1,
-      "kg": 14.5,
+      "kg": 3,
       "photos": [
-        "photos/inv_ADF622_1798602164929_1798602164929_1.jpg",
-        "photos/inv_ADF622_1798602164929_1798602176349_2.jpg",
-        "photos/inv_ADF622_1798602164929_1798602195044_3.jpg",
-        "photos/inv_ADF622_1798602164929_1798602201407_4.jpg"
+        "photos/inv_ADF622_1798687136585_1798687136585_1.jpg",
+        "photos/inv_ADF622_1798687136585_1798687143988_2.jpg"
       ],
-      "kgPayStatus": "paid_mm",
+      "kgPayStatus": "unpaid",
       "kgCurrency": "GBP",
-      "kgGbp": 179,
+      "kgGbp": 39,
       "kgMmk": 0,
-      "rate": 7150,
-      "kgPayDate": "30.12.2026",
+      "rate": 5500,
+      "kgPayDate": "31.12.2026",
       "deliStatus": "pay_uk",
-      "deliCurrency": "MMK",
-      "deliGbp": 0,
-      "deliMmk": 143000,
-      "deliRate": 7150,
+      "deliCurrency": "GBP",
+      "deliGbp": 10,
+      "deliMmk": 0,
+      "deliRate": 5500,
       "deliPayDate": "",
       "insured": false,
       "insCurrency": "MMK",
@@ -52,7 +46,11 @@
       "ready": false,
       "dispatched": false,
       "archived": false,
-      "note": ""
+      "note": "",
+      "insRate": 5500,
+      "discRate": 5500,
+      "invoiceStage": "Revised",
+      "sourceApp": "mm-invoice-v44"
     },
     {
       "id": "inv_ADF621_1798514584205",
